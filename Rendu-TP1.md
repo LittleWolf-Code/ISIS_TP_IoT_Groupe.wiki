@@ -14,15 +14,18 @@
 - PlatformIO ne marcher pas sur les deux PCs Portables
 
 
-
 ## Installer raspberry pi imager
 - raspberry configurer
 
 # avancement de votre projet:
 
+# Consigne a faire Avant le TP :
+- faire marcher platformIO sur les deux PC portable 
+- trouver le Theme projet + Faire recherche sur le Theme
 
 # Consignes TP suivant
--faire marcher platformIO sur les deux PC portable
+
 
 # ressources
-### https://deepbluembedded.com/esp32-mac-address-get-change-arduino/
+
+ https://deepbluembedded.com/esp32-mac-address-get-change-arduino/
