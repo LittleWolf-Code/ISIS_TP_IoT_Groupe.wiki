@@ -10,6 +10,10 @@
 ### Arduino
  - 88:A2:9E:3D:8E:69
 
+##Problem
+-PlatformIO ne marcher pas sur les deux PCs Portables
+
+
 
 ## Installer rasberry pi imager
 
@@ -18,6 +22,7 @@
 
 
 # Consignes TP suivant
+-faire marcher platformIO sur les deux PC portable
 
 # ressources
 ### https://deepbluembedded.com/esp32-mac-address-get-change-arduino/
