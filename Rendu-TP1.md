@@ -21,4 +21,3 @@
 
 # ressources
 ### https://deepbluembedded.com/esp32-mac-address-get-change-arduino/
-# dépôt GitHub
