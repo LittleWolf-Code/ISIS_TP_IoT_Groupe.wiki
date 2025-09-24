@@ -11,7 +11,7 @@
  - 88:A2:9E:3D:8E:69
 
 ##Problem
--PlatformIO ne marcher pas sur les deux PCs Portables
+- PlatformIO ne marcher pas sur les deux PCs Portables
 
 
 
