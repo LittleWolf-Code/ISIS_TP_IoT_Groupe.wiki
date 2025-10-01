@@ -1,0 +1,17 @@
+ESP32 1 (24:DC:C3:14:36:A4 ) : 172.18.32.124
+
+ESP32 2 (C4:DE:E2:AE:D6:E4 ) : 172.18.32.125
+
+ESP32 3 (C4:DE:E2:B1:3E:C8 ) : 172.18.32.126
+
+RaspBerry Pi (MAC_ADDRESS: ) : 172.18.32.70
+
+user : iot
+
+mdp : iotisis
+
+# node red 
+
+user : admin
+
+mdp : 12345678
