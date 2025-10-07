@@ -11,6 +11,7 @@ user : iot
 mdp : iotisis
 
 # node red 
+comment se connecter a Node Red : 172.18.32.70:1880
 
 user : admin
 
