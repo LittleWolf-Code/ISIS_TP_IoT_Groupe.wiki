@@ -4,14 +4,14 @@ ESP32 2 (C4:DE:E2:AE:D6:E4 ) : 172.18.32.125
 
 ESP32 3 (C4:DE:E2:B1:3E:C8 ) : 172.18.32.126
 
-RaspBerry Pi (88:A2:9E:3D:8E:69 ) : 172.18.32.70
+RaspBerry Pi (88:A2:9E:3D:8E:69 ) : 172.18.32.43 
 
 user : iot
 
 mdp : iotisis
 
 # node red 
-lien pour se connecter a Node Red : 172.18.32.70:1880
+lien pour se connecter a Node Red : 172.18.32.43:1880
 
 user : admin
 
