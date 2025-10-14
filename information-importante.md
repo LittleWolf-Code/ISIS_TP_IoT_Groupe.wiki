@@ -16,3 +16,9 @@ lien pour se connecter a Node Red : 172.18.32.43:1880
 user : admin
 
 mdp : 12345678
+
+# Schema projet 
+
+<img width="504" height="537" alt="image" src="https://github.com/user-attachments/assets/1a2f4895-3226-4ff4-926e-dd0f7ac43ae2" />
+
+## Rajout interface Lumineuse ?
