@@ -1,0 +1,1 @@
+GSR : https://g.co/gemini/share/224975c5270f
