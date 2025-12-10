@@ -70,9 +70,13 @@ Serial.print("Message arrived on topic: ");
   Serial.println();
 
 const int button1Pin = 25;
+
 const int button2Pin = 13;
+
 const int button3Pin = 5;
 
 pinMode(button1Pin, INPUT_PULLUP);
+
   pinMode(button2Pin, INPUT_PULLUP);
+
   pinMode(button3Pin, INPUT_PULLUP);
