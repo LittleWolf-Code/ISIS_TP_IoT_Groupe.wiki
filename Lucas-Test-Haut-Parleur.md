@@ -68,3 +68,7 @@ Serial.print("Message arrived on topic: ");
     messageTemp += (char)message[i];
   }
   Serial.println();
+
+const int button1Pin = 25;
+const int button2Pin = 13;
+const int button3Pin = 5;
