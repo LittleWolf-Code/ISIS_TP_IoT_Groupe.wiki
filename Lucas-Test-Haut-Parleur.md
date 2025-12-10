@@ -55,3 +55,16 @@ reconnecte
 client.subscribe("esp32_master/ledrouge");
 
 client.subscribe("esp32_master/ledvert");
+
+
+Serial.print("Message arrived on topic: ");
+  Serial.print(topic);
+  Serial.print(". Message: ");
+  String messageTemp;
+
+  for (int i = 0; i < length; i++)
+  {
+    Serial.print((char)message[i]);
+    messageTemp += (char)message[i];
+  }
+  Serial.println();
