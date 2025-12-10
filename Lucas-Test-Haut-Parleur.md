@@ -80,3 +80,21 @@ pinMode(button1Pin, INPUT_PULLUP);
   pinMode(button2Pin, INPUT_PULLUP);
 
   pinMode(button3Pin, INPUT_PULLUP);
+
+
+
+int buttonState = digitalRead(buttonPin);
+    if (buttonState == LOW)
+    {
+      Serial.print("Publish message: ");
+      String msg = "down";
+      Serial.println(msg);
+      client.publish("esp32_master/button1", msg.c_str());
+    }
+    else
+    {
+      Serial.print("Publish message: ");
+      String msg = "up";
+      Serial.println(msg);
+      client.publish("esp32_master/button1", msg.c_str());
+    }
