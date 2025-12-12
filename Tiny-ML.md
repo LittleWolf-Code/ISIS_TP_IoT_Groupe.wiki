@@ -1,3 +1,11 @@
+Accès modele ml
+
+https://drive.google.com/file/d/10O5-KjVcIyyot7O70_xbp2M-48z_glYW/view?usp=sharing
+
+https://drive.google.com/file/d/1aCDvL2NtPEgV9UODRzeay7h5koqBNMV-/view?usp=sharing
+
+
+
 <img width="730" height="473" alt="image" src="https://github.com/user-attachments/assets/da08f571-7ce7-4e61-8789-ee389748e887" />
 
 
