@@ -17,6 +17,7 @@ user : admin
 
 mdp : 12345678
 
+
 # Schema projet 
 
 <img width="504" height="537" alt="image" src="https://github.com/user-attachments/assets/1a2f4895-3226-4ff4-926e-dd0f7ac43ae2" />
@@ -30,3 +31,5 @@ https://mqtt-explorer.com/
 
 
 <img width="540" height="1041" alt="image" src="https://github.com/user-attachments/assets/c535e423-9634-44e0-aa46-27dc6b54775a" />
+
+https://www.canva.com/design/DAG7krWxRHY/kW6fX-3SGqTZUempVUGkMg/edit?ui=e30
